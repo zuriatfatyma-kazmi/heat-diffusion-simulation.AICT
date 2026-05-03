@@ -7,7 +7,7 @@ This project simulates heat diffusion using Python. It allows users to input tem
 ## Features
 - User input for temperature
 - Real-time simulation output
-- Visual/console-based results
+- Visual results
 
 ## How to Run
 1. Install Python
@@ -29,6 +29,7 @@ This project simulates heat diffusion using Python. It allows users to input tem
  ## Demo
 
 A screen recording of the running program is included in this repository.
+A word file has also been placed in the repository for better understanding and it contains the code and a litte description.
 
 ## Author
 ZORIAT FATIMA KAZMI, DPAM 
