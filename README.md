@@ -26,5 +26,9 @@ This project simulates heat diffusion using Python. It allows users to input tem
 - Python
 - numpy And matplotlib
 
+ ## Demo
+
+A screen recording of the running program is included in this repository.
+
 ## Author
 ZORIAT FATIMA KAZMI, DPAM 
