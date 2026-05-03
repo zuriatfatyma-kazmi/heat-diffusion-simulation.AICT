@@ -11,7 +11,7 @@ This project simulates heat diffusion using Python. It allows users to input tem
 
 ## How to Run
 1. Install Python
-2. Run the file:
+2. Run the file
 
  ## Entering values
    1. Use the given example values first
